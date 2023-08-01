@@ -1,0 +1,582 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		E9A3C1772A797C65001742A8 /* WOMBO_Skit_AppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9A3C1762A797C65001742A8 /* WOMBO_Skit_AppApp.swift */; };
+		E9A3C1792A797C65001742A8 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9A3C1782A797C65001742A8 /* ContentView.swift */; };
+		E9A3C17B2A797C66001742A8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E9A3C17A2A797C66001742A8 /* Assets.xcassets */; };
+		E9A3C17E2A797C66001742A8 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E9A3C17D2A797C66001742A8 /* Preview Assets.xcassets */; };
+		E9A3C1882A797C66001742A8 /* WOMBO_Skit_AppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9A3C1872A797C66001742A8 /* WOMBO_Skit_AppTests.swift */; };
+		E9A3C1922A797C66001742A8 /* WOMBO_Skit_AppUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9A3C1912A797C66001742A8 /* WOMBO_Skit_AppUITests.swift */; };
+		E9A3C1942A797C66001742A8 /* WOMBO_Skit_AppUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9A3C1932A797C66001742A8 /* WOMBO_Skit_AppUITestsLaunchTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		E9A3C1842A797C66001742A8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E9A3C16B2A797C65001742A8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E9A3C1722A797C65001742A8;
+			remoteInfo = "WOMBO Skit App";
+		};
+		E9A3C18E2A797C66001742A8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E9A3C16B2A797C65001742A8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E9A3C1722A797C65001742A8;
+			remoteInfo = "WOMBO Skit App";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		E9A3C1732A797C65001742A8 /* WOMBO Skit App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "WOMBO Skit App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		E9A3C1762A797C65001742A8 /* WOMBO_Skit_AppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WOMBO_Skit_AppApp.swift; sourceTree = "<group>"; };
+		E9A3C1782A797C65001742A8 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		E9A3C17A2A797C66001742A8 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E9A3C17D2A797C66001742A8 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		E9A3C1832A797C66001742A8 /* WOMBO Skit AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "WOMBO Skit AppTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		E9A3C1872A797C66001742A8 /* WOMBO_Skit_AppTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WOMBO_Skit_AppTests.swift; sourceTree = "<group>"; };
+		E9A3C18D2A797C66001742A8 /* WOMBO Skit AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "WOMBO Skit AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		E9A3C1912A797C66001742A8 /* WOMBO_Skit_AppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WOMBO_Skit_AppUITests.swift; sourceTree = "<group>"; };
+		E9A3C1932A797C66001742A8 /* WOMBO_Skit_AppUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WOMBO_Skit_AppUITestsLaunchTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E9A3C1702A797C65001742A8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E9A3C1802A797C66001742A8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E9A3C18A2A797C66001742A8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		E9A3C16A2A797C65001742A8 = {
+			isa = PBXGroup;
+			children = (
+				E9A3C1752A797C65001742A8 /* WOMBO Skit App */,
+				E9A3C1862A797C66001742A8 /* WOMBO Skit AppTests */,
+				E9A3C1902A797C66001742A8 /* WOMBO Skit AppUITests */,
+				E9A3C1742A797C65001742A8 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E9A3C1742A797C65001742A8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E9A3C1732A797C65001742A8 /* WOMBO Skit App.app */,
+				E9A3C1832A797C66001742A8 /* WOMBO Skit AppTests.xctest */,
+				E9A3C18D2A797C66001742A8 /* WOMBO Skit AppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E9A3C1752A797C65001742A8 /* WOMBO Skit App */ = {
+			isa = PBXGroup;
+			children = (
+				E9A3C1762A797C65001742A8 /* WOMBO_Skit_AppApp.swift */,
+				E9A3C1782A797C65001742A8 /* ContentView.swift */,
+				E9A3C17A2A797C66001742A8 /* Assets.xcassets */,
+				E9A3C17C2A797C66001742A8 /* Preview Content */,
+			);
+			path = "WOMBO Skit App";
+			sourceTree = "<group>";
+		};
+		E9A3C17C2A797C66001742A8 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				E9A3C17D2A797C66001742A8 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		E9A3C1862A797C66001742A8 /* WOMBO Skit AppTests */ = {
+			isa = PBXGroup;
+			children = (
+				E9A3C1872A797C66001742A8 /* WOMBO_Skit_AppTests.swift */,
+			);
+			path = "WOMBO Skit AppTests";
+			sourceTree = "<group>";
+		};
+		E9A3C1902A797C66001742A8 /* WOMBO Skit AppUITests */ = {
+			isa = PBXGroup;
+			children = (
+				E9A3C1912A797C66001742A8 /* WOMBO_Skit_AppUITests.swift */,
+				E9A3C1932A797C66001742A8 /* WOMBO_Skit_AppUITestsLaunchTests.swift */,
+			);
+			path = "WOMBO Skit AppUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E9A3C1722A797C65001742A8 /* WOMBO Skit App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E9A3C1972A797C66001742A8 /* Build configuration list for PBXNativeTarget "WOMBO Skit App" */;
+			buildPhases = (
+				E9A3C16F2A797C65001742A8 /* Sources */,
+				E9A3C1702A797C65001742A8 /* Frameworks */,
+				E9A3C1712A797C65001742A8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "WOMBO Skit App";
+			productName = "WOMBO Skit App";
+			productReference = E9A3C1732A797C65001742A8 /* WOMBO Skit App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E9A3C1822A797C66001742A8 /* WOMBO Skit AppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E9A3C19A2A797C66001742A8 /* Build configuration list for PBXNativeTarget "WOMBO Skit AppTests" */;
+			buildPhases = (
+				E9A3C17F2A797C66001742A8 /* Sources */,
+				E9A3C1802A797C66001742A8 /* Frameworks */,
+				E9A3C1812A797C66001742A8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E9A3C1852A797C66001742A8 /* PBXTargetDependency */,
+			);
+			name = "WOMBO Skit AppTests";
+			productName = "WOMBO Skit AppTests";
+			productReference = E9A3C1832A797C66001742A8 /* WOMBO Skit AppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		E9A3C18C2A797C66001742A8 /* WOMBO Skit AppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E9A3C19D2A797C66001742A8 /* Build configuration list for PBXNativeTarget "WOMBO Skit AppUITests" */;
+			buildPhases = (
+				E9A3C1892A797C66001742A8 /* Sources */,
+				E9A3C18A2A797C66001742A8 /* Frameworks */,
+				E9A3C18B2A797C66001742A8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E9A3C18F2A797C66001742A8 /* PBXTargetDependency */,
+			);
+			name = "WOMBO Skit AppUITests";
+			productName = "WOMBO Skit AppUITests";
+			productReference = E9A3C18D2A797C66001742A8 /* WOMBO Skit AppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E9A3C16B2A797C65001742A8 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1430;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					E9A3C1722A797C65001742A8 = {
+						CreatedOnToolsVersion = 14.3.1;
+					};
+					E9A3C1822A797C66001742A8 = {
+						CreatedOnToolsVersion = 14.3.1;
+						TestTargetID = E9A3C1722A797C65001742A8;
+					};
+					E9A3C18C2A797C66001742A8 = {
+						CreatedOnToolsVersion = 14.3.1;
+						TestTargetID = E9A3C1722A797C65001742A8;
+					};
+				};
+			};
+			buildConfigurationList = E9A3C16E2A797C65001742A8 /* Build configuration list for PBXProject "WOMBO Skit App" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = E9A3C16A2A797C65001742A8;
+			productRefGroup = E9A3C1742A797C65001742A8 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E9A3C1722A797C65001742A8 /* WOMBO Skit App */,
+				E9A3C1822A797C66001742A8 /* WOMBO Skit AppTests */,
+				E9A3C18C2A797C66001742A8 /* WOMBO Skit AppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E9A3C1712A797C65001742A8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E9A3C17E2A797C66001742A8 /* Preview Assets.xcassets in Resources */,
+				E9A3C17B2A797C66001742A8 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E9A3C1812A797C66001742A8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E9A3C18B2A797C66001742A8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E9A3C16F2A797C65001742A8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E9A3C1792A797C65001742A8 /* ContentView.swift in Sources */,
+				E9A3C1772A797C65001742A8 /* WOMBO_Skit_AppApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E9A3C17F2A797C66001742A8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E9A3C1882A797C66001742A8 /* WOMBO_Skit_AppTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E9A3C1892A797C66001742A8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E9A3C1942A797C66001742A8 /* WOMBO_Skit_AppUITestsLaunchTests.swift in Sources */,
+				E9A3C1922A797C66001742A8 /* WOMBO_Skit_AppUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E9A3C1852A797C66001742A8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E9A3C1722A797C65001742A8 /* WOMBO Skit App */;
+			targetProxy = E9A3C1842A797C66001742A8 /* PBXContainerItemProxy */;
+		};
+		E9A3C18F2A797C66001742A8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E9A3C1722A797C65001742A8 /* WOMBO Skit App */;
+			targetProxy = E9A3C18E2A797C66001742A8 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		E9A3C1952A797C66001742A8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		E9A3C1962A797C66001742A8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E9A3C1982A797C66001742A8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"WOMBO Skit App/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.aiwomboskit.WOMBO-Skit-App";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E9A3C1992A797C66001742A8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"WOMBO Skit App/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.aiwomboskit.WOMBO-Skit-App";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E9A3C19B2A797C66001742A8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.aiwomboskit.WOMBO-Skit-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WOMBO Skit App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WOMBO Skit App";
+			};
+			name = Debug;
+		};
+		E9A3C19C2A797C66001742A8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.aiwomboskit.WOMBO-Skit-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WOMBO Skit App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WOMBO Skit App";
+			};
+			name = Release;
+		};
+		E9A3C19E2A797C66001742A8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.aiwomboskit.WOMBO-Skit-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "WOMBO Skit App";
+			};
+			name = Debug;
+		};
+		E9A3C19F2A797C66001742A8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.aiwomboskit.WOMBO-Skit-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "WOMBO Skit App";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E9A3C16E2A797C65001742A8 /* Build configuration list for PBXProject "WOMBO Skit App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E9A3C1952A797C66001742A8 /* Debug */,
+				E9A3C1962A797C66001742A8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E9A3C1972A797C66001742A8 /* Build configuration list for PBXNativeTarget "WOMBO Skit App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E9A3C1982A797C66001742A8 /* Debug */,
+				E9A3C1992A797C66001742A8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E9A3C19A2A797C66001742A8 /* Build configuration list for PBXNativeTarget "WOMBO Skit AppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E9A3C19B2A797C66001742A8 /* Debug */,
+				E9A3C19C2A797C66001742A8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E9A3C19D2A797C66001742A8 /* Build configuration list for PBXNativeTarget "WOMBO Skit AppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E9A3C19E2A797C66001742A8 /* Debug */,
+				E9A3C19F2A797C66001742A8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E9A3C16B2A797C65001742A8 /* Project object */;
+}
